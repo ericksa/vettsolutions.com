@@ -1,0 +1,51 @@
+name: Deploy Jekyll Site to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      with:
+       persist-credentials: false
+
+    - name: Setup Ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        bundler-cache: true # runs 'bundle install' and caches installed gems
+
+    - name: Install dependencies
+      run: |
+        gem install jekyll
+        gem install jekyll-sitemap
+        gem install jekyll-feed
+
+    - name: Build site
+      run: jekyll build --profile
+
+    - name: Deploy to GitHub Pages
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./_site
+        cname: vettsolutions.com
+        force_orphan: true
+
+    - name: Post deployment summary
+      if: success()
+      run: |
+        echo "✅ Site deployed successfully!"
+        echo "🌐 https://vettsolutions.com"
+
+    - name: Failure notification
+      if: failure()
+      run: |
+        echo "❌ Deployment failed!"
+        exit 1

@@ -1,0 +1,40 @@
+<header class="site-header">
+  <div class="header-container">
+    <a href="/" class="logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="16" fill="#0c4a6e"/>
+        <path d="M12 16h8v8h-8v-8z" fill="#0ea5e9"/>
+        <circle cx="16" cy="16" r="4" fill="white"/>
+      </svg>
+      <span class="logo-text">{{ site.data.business.business.name }}</span>
+    </a>
+    
+    <nav class="site-nav" id="site-nav">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      
+      <ul class="nav-list">
+        <li><a href="{{ site.baseurl }}/">Home</a></li>
+        <li><a href="{{ site.baseurl }}/about/">About</a></li>
+        <li><a href="{{ site.baseurl }}/services/">Services</a></li>
+        <li><a href="{{ site.baseurl }}/faq/">FAQ</a></li>
+        <li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
+      </ul>
+      
+      <a href="{{ site.data.business.booking_link }}" class="nav-cta">Book a Call</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const navToggle = document.getElementById('nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  
+  navToggle.addEventListener('click', function() {
+    siteNav.classList.toggle('active');
+    navToggle.classList.toggle('active');
+  });
+});
+</script>

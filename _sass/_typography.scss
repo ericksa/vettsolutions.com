@@ -1,0 +1,95 @@
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-sans;
+  font-weight: $font-weight-semibold;
+  line-height: 1.2;
+  color: $color-text;
+  margin-bottom: $space-md;
+}
+
+h1 { font-size: $font-size-4xl; }
+h2 { font-size: $font-size-3xl; }
+h3 { font-size: $font-size-2xl; }
+h4 { font-size: $font-size-xl; }
+
+// Heading colors
+h1, h2, h3, h4 {
+  --heading-color: var(--color-text);
+}
+
+p {
+  margin-bottom: $space-md;
+  line-height: 1.7;
+  color: $color-text-muted;
+}
+
+// Lead paragraph
+.lead {
+  font-size: $font-size-lg;
+  color: $color-text-muted;
+  margin-bottom: $space-lg;
+}
+
+// Strong text
+strong {
+  color: $color-text;
+  font-weight: $font-weight-semibold;
+}
+
+// Blockquote
+blockquote {
+  margin: $space-lg 0;
+  padding: $space-md;
+  border-left: 4px solid $color-secondary;
+  background-color: $color-bg-alt;
+  color: $color-text;
+  font-style: italic;
+}
+
+// Lists
+ul, ol {
+  margin-bottom: $space-md;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: $space-xs;
+}
+
+// Code
+code {
+  font-family: $font-family-mono;
+  font-size: 0.875em;
+  padding: 0.25em 0.5em;
+  margin: 0;
+  font-weight: $font-weight-regular;
+  color: $color-text;
+  background-color: $color-bg-alt;
+  border-radius: $radius-sm;
+}
+
+pre {
+  overflow-x: auto;
+  padding: $space-md;
+  margin-bottom: $space-md;
+  border-radius: $radius-md;
+  background-color: $color-bg-alt;
+}
+
+// Table
+table {
+  width: 100%;
+  margin-bottom: $space-lg;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: $space-sm;
+  text-align: left;
+  border-bottom: 1px solid $color-border;
+}
+
+th {
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}

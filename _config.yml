@@ -1,0 +1,63 @@
+# Jekyll Configuration
+# Vet Tech Solutions - SDVOSB Government IT Consulting
+
+title: "{{ site.data.business.business.name }}"
+email: "{{ site.data.business.contact.email }}"
+description: "{{ site.data.business.business.description }}"
+
+baseurl: "/"
+url: "https://vettsolutions.com"
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+  syntax_highlighter: rouge
+
+# Collections
+collections:
+  services:
+    output: true
+    permalink: /services/:name/
+
+# Exclude from build
+exclude:
+  - .git
+  - .github
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+#defaults:
+#  - scope:
+#      path: ""
+#    values:
+#      layout: default
+#      comments: false
+
+# Build settings
+highlighter: rouge
+incremental: false
+lsi: false
+force_polling: false
+future: false
+unmarked: false
+
+# GitHub Pages
+github_pages: true
+remote_theme: :jekyll-theme-cayman
+lsi: false
+force_colletion_build: false
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  html_to_math: true
+  hard_wrap: true

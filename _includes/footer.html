@@ -1,0 +1,50 @@
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="{{ site.baseurl }}/" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="12" fill="#0c4a6e"/>
+          <circle cx="12" cy="12" r="4" fill="#0ea5e9"/>
+        </svg>
+        <span>VetTechSolutions</span>
+      </a>
+      <p class="footer-tagline">{{ site.data.business.business.description }}</p>
+      
+      <div class="certifications-grid">
+        <img src="/assets/images/sdvosb-badge.svg" alt="SDVOSB Certified" width="120" height="40">
+        <img src="/assets/images/sam-badge.svg" alt="SAM.gov Registered" width="80" height="40">
+      </div>
+    </div>
+    
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="{{ site.baseurl }}/">Home</a></li>
+          <li><a href="{{ site.baseurl }}/about/">About</a></li>
+          <li><a href="{{ site.baseurl }}/services/">Services</a></li>
+          <li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>📞 <a href="tel:{{ site.data.business.contact.phone | replace: '-', '' }}">{{ site.data.business.contact.phone }}</a></p>
+        <p>✉️ <a href="mailto:{{ site.data.business.contact.email }}">{{ site.data.business.contact.email }}</a></p>
+        <p>📍 {{ site.data.business.contact.address }}</p>
+      </div>
+      
+      <div class="footer-column">
+        <h3>Certifications</h3>
+        <p><strong>UEI:</strong> {{ site.data.business.registrations.uei }}</p>
+        <p><strong>CAGE:</strong> {{ site.data.business.registrations.cage }}</p>
+        <p><strong>Security:</strong> {{ site.data.business.registrations.security_clearance }}</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; {{ 'now' | date: '%Y' }} Vet Tech Solutions LLC. SBA-Verified SDVOSB.</p>
+    <a href="{{ site.baseurl }}/assets/pdf/capability-statement.pdf" class="footer-download" download>Download Capability Statement</a>
+  </div>
+</footer>

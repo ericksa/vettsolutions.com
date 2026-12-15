@@ -1,0 +1,107 @@
+# Vet Tech Solutions - Business Data
+# Centralized configuration for all pages
+
+business:
+  name: "Vet Tech Solutions"
+  legal_name: "Vet Tech Solutions LLC"
+  tagline: "Enterprise IT Consulting for Federal Agencies"
+  description: "SBA-Verified Service-Disabled Veteran-Owned Small Business delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies."
+
+contact:
+  email: "aerickson@vettsolutions.com"
+  phone: "231-343-7221"
+  address: "914 Benston Road, Whitehall, MI 49461"
+  hours: "Monday-Friday: 9:00 AM - 5:00 PM EST"
+
+registrations:
+  uei: "K42NWM2PAM81"
+  cage: "9TJM8"
+  sba_verification: "active"
+  security_clearance: "Secret (valid through 2027)"
+
+services:
+  - id: "aws-cloud"
+    title: "AWS Cloud Infrastructure"
+    icon: "☁️"
+    description: "FedRAMP-compliant cloud architecture on AWS GovCloud with enterprise-grade security."
+    features:
+      - "Cloud migration & architecture"
+      - "FedRAMP compliant"
+      - "Infrastructure as Code"
+      - "Disaster recovery planning"
+    pdf: "https://drive.google.com/file/d/1AwsCloudBrochure/view?usp=sharing"
+
+  - id: "java-spring"
+    title: "Java/Spring Boot Development"
+    icon: "☕"
+    description: "Enterprise-grade microservices built with modern Java frameworks and secure DevOps practices."
+    features:
+      - "Java 21 & Spring Boot 3"
+      - "Microservices architecture"
+      - "RESTful API design"
+      - "Legacy modernization"
+    pdf: "https://drive.google.com/file/d/1JavaSpringBrochure/view?usp=sharing"
+
+  - id: "cybersecurity"
+    title: "Cybersecurity & Compliance"
+    icon: "🛡️"
+    description: "FISMA/NIST 800-53 compliance expertise for secure government systems."
+    features:
+      - "FISMA compliance"
+      - "NIST framework alignment"
+      - "Identity & Access Management"
+      - "PKI/PIV integration"
+    pdf: "https://drive.google.com/file/d/1CybersecurityBrochure/view?usp=sharing"
+
+  - id: "devops"
+    title: "DevOps & CI/CD"
+    icon: "⚙️"
+    description: "Secure delivery pipelines with automated testing, deployment, and infrastructure management."
+    features:
+      - "GitHub Actions automation"
+      - "Container orchestration"
+      - "Security scanning"
+      - "Monitoring solutions"
+    pdf: "https://drive.google.com/file/d/1DevOpsBrochure/view?usp=sharing"
+
+certifications:
+  - name: "SDVOSB"
+    title: "SBA-Verified SDVOSB"
+    description: "Service-Disabled Veteran-Owned Small Business"
+    image: "/assets/images/sdvosb-badge.svg"
+
+  - name: "VOSB"
+    title: "Veteran-Owned Small Business"
+    description: "Registered with VA"
+    image: "/assets/images/vosb-badge.svg"
+
+  - name: "SAM"
+    title: "SAM.gov Registered"
+    description: "UEI: {{ site.data.business.registrations.uei }}"
+    image: "/assets/images/sam-badge.svg"
+
+  - name: "CLEARANCE"
+    title: "Active Security Clearance"
+    description: "Secret clearance valid through 2027"
+    image: "/assets/images/clearance-badge.svg"
+
+naics_codes:
+  - "541511 - Custom Computer Programming Services"
+  - "541512 - Computer Systems Design Services"
+  - "541513 - Computer Facilities Management Services"
+  - "541519 - Other Computer Related Services"
+  - "541690 - Other Scientific and Technical Consulting Services"
+  - "541990 - All Other Professional, Scientific, and Technical Services"
+  - "518210 - Computing Infrastructure Providers"
+
+social:
+  linkedin: "https://www.linkedin.com/company/vetttechsolutions"
+  github: "https://github.com/ericksa/vettsolutions.com"
+
+booking_link: "https://calendar.google.com/calendar/u/0/r scheduling"
+pdf_brochure: "/assets/pdf/capability-statement.pdf"
+
+meta:
+  title: "Vet Tech Solutions - SDVOSB Government IT Consulting"
+  description: "SBA-Verified Service-Disabled Veteran-Owned Small Business delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies."
+  keywords: "SDVOSB, government IT, AWS, cybersecurity, DevOps, Java, Spring Boot, FedRAMP, FISMA, NIST"
