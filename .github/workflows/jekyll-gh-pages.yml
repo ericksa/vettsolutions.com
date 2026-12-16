@@ -6,9 +6,20 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  mode: cancel
+
 jobs:
   build:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    environment: github-pages
     
     steps:
     - name: Checkout code
@@ -21,21 +32,14 @@ jobs:
         bundler-cache: true
 
     - name: Install dependencies
-      run: |
-        gem install jekyll
-        gem install jekyll-sitemap
-        gem install jekyll-feed
+      run: bundle install --jobs 4 --retry 3
 
     - name: Build site
       run: bundle exec jekyll build
 
     - name: Deploy to GitHub Pages
-      uses: peaceiris/actions-gh-pages@v3
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./_site
-        cname: vettsolutions.com
-        force_orphan: true
+      id: deployment
+      uses: actions/deploy-pages@v4
 
     - name: Success notification
       if: success()
