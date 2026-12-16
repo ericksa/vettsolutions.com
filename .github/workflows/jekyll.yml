@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     environment: github-pages
     
+    container:
+      image: ruby:3.1
+      
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
@@ -28,13 +31,11 @@ jobs:
 
     - name: Install dependencies
       run: |
-        apt-get update
-        apt-get install -y ruby-full build-essential
         gem install bundler jekyll jekyll-sitemap jekyll-feed
       shell: bash
 
     - name: Build site
-      run: bundle exec jekyll build --baseurl "${{ steps.configure-pages.outputs.basepath }}"
+      run: jekyll build --baseurl "${{ steps.configure-pages.outputs.basepath }}"
       env:
         JEKYLL_ENV: production
 
