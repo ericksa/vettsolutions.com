@@ -18,29 +18,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     environment: github-pages
-    
+
     container:
-      image: ruby:3.1
-      
+      image: jekyll/jekyll:4.3.2
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    - name: Setup Pages
-      uses: actions/configure-pages@v5
-
-    - name: Install dependencies
-      run: |
-        gem install bundler jekyll jekyll-sitemap jekyll-feed
-      shell: bash
-
     - name: Build site
-      run: jekyll build --baseurl "${{ steps.configure-pages.outputs.basepath }}"
+      run: jekyll build
       env:
         JEKYLL_ENV: production
 
     - name: Upload artifact
       uses: actions/upload-pages-artifact@v3
+      with:
+        path: ./_site
 
   deploy:
     environment:
