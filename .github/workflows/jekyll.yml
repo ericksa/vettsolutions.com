@@ -20,7 +20,7 @@ jobs:
     environment: github-pages
 
     container:
-      image: jekyll/jekyll:4.3.2
+      image: jekyll/builder:latest
 
     steps:
     - name: Checkout code
