@@ -117,4 +117,4 @@ permalink: /
       </a>
     </div>
   </div>
-</section>
+</section> # small edit
