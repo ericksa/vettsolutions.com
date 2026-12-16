@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CertShowcase from '../components/CertShowcase.astro';
+import ProcurementSnapshot from '../components/ProcurementSnapshot.astro';
+
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BAACo1AeBgQNwShiAEId_i50GrQngwV_irk1BiWtmkiR7o1-CPso5Z61wfdWVsEM-K-pExO3D?gv=true';
+---
+
+<Layout title="Contracting" description="How to put Vet Tech Solutions LLC on contract — FAR 19.1406 SDVOSB sole-source authority, set-asides, teaming, NAICS and PSC codes.">
+  <section class="pt-32 pb-12">
+    <div class="container text-center">
+      <p class="text-cyan-300 font-semibold tracking-widest uppercase text-sm mb-3">Federal Contracting</p>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">How to Put Us on Contract</h1>
+      <p class="text-xl text-slate-300 max-w-3xl mx-auto">Streamlined SDVOSB contracting pathways for federal IT services — no full-and-open competition required for eligible awards.</p>
+    </div>
+  </section>
+
+  <ProcurementSnapshot />
+
+  <section class="section section-dark" aria-labelledby="pathways-heading">
+    <div class="container">
+      <h2 id="pathways-heading" class="section-title">Contracting Pathways</h2>
+      <p class="section-subtitle">Four proven routes agencies and large primes use to engage Vet Tech Solutions LLC.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card">
+          <h3 class="text-lg">Direct Sole-Source Awards (FAR 19.1406)</h3>
+          <p class="mt-2">Eligible for streamlined sole-source federal IT service contracts up to <strong class="text-cyan-300">$5 Million</strong> without full-and-open competition delays. SBA VetCert certification streamlines agency approval.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">SDVOSB &amp; VOSB Set-Asides (FAR 19.1405 &amp; VAAR 819.70)</h3>
+          <p class="mt-2">Eligible for agency-wide SDVOSB set-asides and top-tier VA Veterans First Contracting Program priority for set-aside and sole-source awards.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">Prime Teaming &amp; Subcontracting</h3>
+          <p class="mt-2">Turnkey subcontractor partner helping Large Primes meet mandatory federal SDVOSB (3%) and SDB goals, with rapid NDA and Teaming Agreement turnaround.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">RFIs, Sources Sought &amp; Simplified Acquisition</h3>
+          <p class="mt-2">Fast response to Sources Sought notices, RFIs, and micro-purchase / simplified acquisition task orders with tailored capability statements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="codes-heading">
+    <div class="container max-w-5xl mx-auto">
+      <h2 id="codes-heading" class="section-title">Official Codes — NAICS &amp; PSC</h2>
+      <p class="section-subtitle">Copy-ready codes for market research, SAM.gov registration, and set-aside justification.</p>
+
+      <h3 class="text-xl font-bold text-cyan-300 mb-4">NAICS Codes</h3>
+      <div class="overflow-x-auto rounded-xl border border-slate-700/50 mb-10">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead>
+            <tr class="bg-navy-light text-white">
+              <th scope="col" class="px-4 py-3 font-semibold">Code</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Description</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-200">
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541511</td><td class="px-4 py-3">Custom Computer Programming Services <span class="text-cyan-300">(Primary)</span></td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541512</td><td class="px-4 py-3">Computer Systems Design Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541513</td><td class="px-4 py-3">Computer Facilities Management Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">518210</td><td class="px-4 py-3">Computing Infrastructure &amp; Cloud Providers</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541518</td><td class="px-4 py-3">Computer Systems Integration Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541519</td><td class="px-4 py-3">Other Computer Related Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541690</td><td class="px-4 py-3">Other Scientific &amp; Technical Consulting Services</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-xl font-bold text-cyan-300 mb-4">Product Service Codes (PSCs)</h3>
+      <div class="overflow-x-auto rounded-xl border border-slate-700/50">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead>
+            <tr class="bg-navy-light text-white">
+              <th scope="col" class="px-4 py-3 font-semibold">Code</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Description</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-200">
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DA01</td><td class="px-4 py-3">IT &amp; Telecom — Business Application / Software Development</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DB10</td><td class="px-4 py-3">Cloud Computing / IaaS &amp; PaaS</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DJ01</td><td class="px-4 py-3">IT Security &amp; Compliance</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DE01</td><td class="px-4 py-3">IT Systems Development &amp; Integration</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Verified Certifications &amp; Registrations</h2>
+      <CertShowcase />
+      <div class="mt-12 text-center">
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary px-8 py-3 text-lg">Book a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+</Layout>

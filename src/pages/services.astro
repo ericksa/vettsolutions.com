@@ -1,84 +1,100 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ProcurementSnapshot from '../components/ProcurementSnapshot.astro';
+
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BAACo1AeBgQNwShiAEId_i50GrQngwV_irk1BiWtmkiR7o1-CPso5Z61wfdWVsEM-K-pExO3D?gv=true';
 ---
 
-<Layout title="Services" description="Vet Tech Solutions federal IT services: Information Systems Design, Custom Software Development, Emerging Tech / AI & Vector DBs, Cybersecurity FedRAMP & FISMA.">
+<Layout title="Services" description="Vet Tech Solutions federal IT services: Information Systems Design, Custom Software Development, Emerging Technologies & AI, Cybersecurity FedRAMP & FISMA.">
   <section class="pt-32 pb-12">
     <div class="container text-center">
       <h1 class="text-4xl md:text-5xl font-bold mb-4">Services</h1>
-      <p class="text-xl text-slate-300 max-w-2xl mx-auto">Core competencies built for federal mission requirements.</p>
+      <p class="text-xl text-slate-300 max-w-3xl mx-auto">Four capability-statement core competencies, built for federal mission requirements and 2026 compliance frameworks.</p>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-        <div>
-          <h2 class="text-3xl font-bold mb-6">1. Information Systems Design</h2>
-          <p>Architecture, integration, and modernization of federal information systems with emphasis on resilience, scalability, and security.</p>
-          <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
-            <li>System architecture & engineering</li>
-            <li>Cloud migration & modernization</li>
-            <li>Legacy system integration</li>
-            <li>Disaster recovery & high availability</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3 class="text-xl font-bold text-cyan-300 mb-2">Core Competency</h3>
-          <p>Design secure, scalable federal information systems aligned to mission objectives and enterprise standards.</p>
-        </div>
+  <section class="section" aria-labelledby="svc-design-heading">
+    <div class="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div>
+        <h2 id="svc-design-heading" class="text-3xl font-bold mb-6">1. Information Systems Design</h2>
+        <p>Architecture, integration, and modernization of federal information systems with emphasis on resilience, scalability, and security.</p>
+        <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+          <li>AWS GovCloud, hybrid/multi-cloud architecture</li>
+          <li>Legacy system modernization & migration</li>
+          <li>System interoperability & enterprise integration</li>
+          <li>Disaster recovery & high availability</li>
+        </ul>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
-        <div class="card order-2 lg:order-2">
-          <h3 class="text-xl font-bold text-cyan-300 mb-2">Core Competency</h3>
-          <p>Full-stack application development — Java/Spring Boot, React, Node.js — tailored to mission requirements.</p>
-        </div>
-        <div>
-          <h2 class="text-3xl font-bold mb-6">2. Custom Software Development</h2>
-          <p>Agile delivery of secure, compliant software solutions that modernize federal operations and citizen-facing services.</p>
-          <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
-            <li>Java / Spring Boot back-ends</li>
-            <li>React & TypeScript front-ends</li>
-            <li>Node.js APIs & micro-services</li>
-            <li>DevOps & CI/CD pipelines</li>
-          </ul>
-        </div>
+      <div class="card">
+        <h3 class="text-xl font-bold text-cyan-300 mb-2">Outcome</h3>
+        <p>Secure, scalable federal information systems aligned to mission objectives and enterprise standards.</p>
       </div>
     </div>
   </section>
 
-  <section class="section section-dark">
-    <div class="container">
-      <h2 class="section-title mb-12">Emerging Technologies & Cybersecurity</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="card">
-          <h3 class="text-2xl font-bold text-cyan-300 mb-4">Emerging Tech / AI & Vector Databases</h3>
-          <p>Retrieval-Augmented Generation (RAG), semantic search, and vector database implementations for intelligent federal platforms and decision support.</p>
-          <ul class="mt-4 space-y-1 list-disc pl-6 text-sm text-slate-300">
-            <li>Vector DB (Pinecone, Weaviate, pgvector)</li>
-            <li>LLM orchestration & prompt engineering</li>
-            <li>Semantic search & knowledge bases</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3 class="text-2xl font-bold text-cyan-300 mb-4">Cybersecurity / FedRAMP & FISMA</h3>
-          <p>Zero-trust architecture, compliance automation, and continuous monitoring aligned to NIST SP 800-53 and FedRAMP baselines.</p>
-          <ul class="mt-4 space-y-1 list-disc pl-6 text-sm text-slate-300">
-            <li>FedRAMP Moderate readiness</li>
-            <li>FISMA / NIST 800-53 controls</li>
-            <li>Zero-trust network architecture</li>
-            <li>Continuous monitoring & ATO support</li>
-          </ul>
-        </div>
+  <section class="section section-dark" aria-labelledby="svc-dev-heading">
+    <div class="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div class="card order-2 lg:order-1">
+        <h3 class="text-xl font-bold text-cyan-300 mb-2">Outcome</h3>
+        <p>Agile delivery of secure, compliant software that modernizes federal operations and citizen-facing services.</p>
+      </div>
+      <div class="order-1 lg:order-2">
+        <h2 id="svc-dev-heading" class="text-3xl font-bold mb-6">2. Custom Software Development</h2>
+        <p>Full-stack application development tailored to mission requirements, delivered through a secure DevSecOps SDLC.</p>
+        <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+          <li>Java 21 / Spring Boot 3 microservices</li>
+          <li>React & TypeScript front-ends · Node.js APIs</li>
+          <li>DevSecOps & CI/CD pipelines</li>
+          <li>Secure REST APIs & database optimization</li>
+        </ul>
       </div>
     </div>
   </section>
+
+  <section class="section" aria-labelledby="svc-ai-heading">
+    <div class="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div>
+        <h2 id="svc-ai-heading" class="text-3xl font-bold mb-6">3. Emerging Technologies &amp; AI</h2>
+        <p>Retrieval-Augmented Generation (RAG), semantic search, and vector database implementations for intelligent federal platforms and decision support.</p>
+        <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+          <li>AI-powered data ingestion pipelines</li>
+          <li>Intelligent contract automation tools</li>
+          <li>Vector database implementation for AI (Pinecone, Weaviate, pgvector)</li>
+          <li>Redis memory optimization & process automation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="text-xl font-bold text-cyan-300 mb-2">Outcome</h3>
+        <p>Searchable institutional knowledge and automated workflows that cut manual review time across federal programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" aria-labelledby="svc-cyber-heading">
+    <div class="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div class="card order-2 lg:order-1">
+        <h3 class="text-xl font-bold text-cyan-300 mb-2">Outcome</h3>
+        <p>Continuous monitoring, compliance automation, and RMF/ATO support aligned to NIST and FedRAMP baselines.</p>
+      </div>
+      <div class="order-1 lg:order-2">
+        <h2 id="svc-cyber-heading" class="text-3xl font-bold mb-6">4. Cybersecurity &amp; Compliance</h2>
+        <p>Zero-trust architecture, compliance automation, and continuous monitoring aligned to 2026 federal frameworks.</p>
+        <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+          <li>FedRAMP · FISMA · NIST SP 800-53 / 800-171</li>
+          <li>CMMC 2.0 readiness · RMF / ATO support</li>
+          <li>Zero Trust Architecture & PKI/PIV & IAM</li>
+          <li>Continuous monitoring & vulnerability management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <ProcurementSnapshot />
 
   <section class="section section-dark text-center pt-0">
     <div class="container max-w-3xl mx-auto">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Which service fits your mission?</h2>
-      <a href="/contact/" class="btn btn-primary btn-lg">Request a Capability Brief</a>
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary btn-lg">Schedule via Calendar</a>
     </div>
   </section>
 </Layout>

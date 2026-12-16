@@ -1,4 +1,5 @@
 ---
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BAACo1AeBgQNwShiAEId_i50GrQngwV_irk1BiWtmkiR7o1-CPso5Z61wfdWVsEM-K-pExO3D?gv=true';
 ---
 <header class="navbar">
   <div class="container flex items-center justify-between h-16 md:h-20">
@@ -7,31 +8,33 @@
       <span class="font-bold text-lg md:text-xl text-white">Vet Tech Solutions</span>
     </a>
 
-    <nav class="hidden md:flex items-center gap-6">
+    <nav class="hidden md:flex items-center gap-6" aria-label="Primary">
       <a href="/" class="nav-link text-white hover:text-cyan-300 font-medium">Home</a>
       <a href="/about/" class="text-white hover:text-cyan-300 font-medium">About</a>
       <a href="/services/" class="text-white hover:text-cyan-300 font-medium">Services</a>
+      <a href="/contracting/" class="text-white hover:text-cyan-300 font-medium">Contracting</a>
       <a href="/faq/" class="text-white hover:text-cyan-300 font-medium">FAQ</a>
       <a href="/contact/" class="text-white hover:text-cyan-300 font-medium">Contact</a>
-      <a href="/contact/" class="btn btn-primary px-4 py-2 text-sm">Book a Call</a>
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary px-4 py-2 text-sm">Book a Call</a>
     </nav>
 
     <!-- Mobile toggle -->
-    <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none" aria-label="Toggle menu">
+    <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
       </svg>
     </button>
   </div>
 
-  <nav id="mobile-nav" class="md:hidden hidden bg-navy border-t border-slate/20">
+  <nav id="mobile-nav" class="md:hidden hidden bg-navy border-t border-slate/20" aria-label="Mobile">
     <div class="container py-4 flex flex-col gap-4">
       <a href="/" class="text-white hover:text-cyan-300 font-medium py-2">Home</a>
       <a href="/about/" class="text-white hover:text-cyan-300 font-medium py-2">About</a>
       <a href="/services/" class="text-white hover:text-cyan-300 font-medium py-2">Services</a>
+      <a href="/contracting/" class="text-white hover:text-cyan-300 font-medium py-2">Contracting</a>
       <a href="/faq/" class="text-white hover:text-cyan-300 font-medium py-2">FAQ</a>
       <a href="/contact/" class="text-white hover:text-cyan-300 font-medium py-2">Contact</a>
-      <a href="/contact/" class="btn btn-primary text-center">Book a Call</a>
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary text-center">Book a Call</a>
     </div>
   </nav>
 
@@ -41,6 +44,7 @@
   const button = document.getElementById('mobile-menu-button');
   const menu = document.getElementById('mobile-nav');
   button?.addEventListener('click', () => {
-    menu?.classList.toggle('hidden');
+    const isHidden = menu?.classList.toggle('hidden');
+    button.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
   });
 </script>

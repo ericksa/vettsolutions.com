@@ -1,6 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CertShowcase from '../components/CertShowcase.astro';
+import ProcurementSnapshot from '../components/ProcurementSnapshot.astro';
+
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BAACo1AeBgQNwShiAEId_i50GrQngwV_irk1BiWtmkiR7o1-CPso5Z61wfdWVsEM-K-pExO3D?gv=true';
 ---
 
 <Layout title="Home" description="SBA-Verified SDVOSB federal IT consulting — cloud, software, AI/ML, cybersecurity for DoD, VA, HHS, DOJ.">
@@ -24,9 +27,9 @@ import CertShowcase from '../components/CertShowcase.astro';
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
         <a href="/pdf/capability-statement.pdf" class="btn btn-primary px-8 py-3 text-lg" download>Download Capability Statement</a>
-        <a href="/contact/" class="btn btn-outline px-8 py-3 text-lg">Book Consultation</a>
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-outline px-8 py-3 text-lg">Schedule via Calendar</a>
       </div>
-      <!-- Stat bar -->
+      <!-- Static stat bar — no JS counters -->
       <div class="grid grid-cols-3 gap-8 max-w-md mx-auto mb-12 sm:mb-16">
         <div class="stat">
           <span class="stat-value">20+</span>
@@ -44,34 +47,114 @@ import CertShowcase from '../components/CertShowcase.astro';
     </div>
   </section>
 
-  <!-- Certifications & Registrations -->
-  <section class="section section-dark">
+  <ProcurementSnapshot />
+
+  <!-- How to Put Us on Contract -->
+  <section class="section section-dark" aria-labelledby="pathways-heading">
     <div class="container">
-      <h2 class="section-title">Verified Certifications & Registrations</h2>
-      <CertShowcase />
+      <h2 id="pathways-heading" class="section-title">How to Put Us on Contract</h2>
+      <p class="section-subtitle">Four proven routes agencies and Large Primes use to engage Vet Tech Solutions LLC.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card">
+          <h3 class="text-lg">Direct Sole-Source Awards (FAR 19.1406)</h3>
+          <p class="mt-2">Eligible for streamlined sole-source federal IT service contracts up to <strong class="text-cyan-300">$5 Million</strong> without full-and-open competition delays. SBA VetCert certification streamlines agency approval.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">SDVOSB &amp; VOSB Set-Asides (FAR 19.1405 &amp; VAAR 819.70)</h3>
+          <p class="mt-2">Eligible for agency-wide SDVOSB set-asides and top-tier VA Veterans First Contracting Program priority.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">Prime Teaming &amp; Subcontracting</h3>
+          <p class="mt-2">Turnkey subcontractor partner helping Large Primes meet mandatory federal SDVOSB (3%) and SDB goals, with rapid NDA and Teaming Agreement turnaround.</p>
+        </div>
+        <div class="card">
+          <h3 class="text-lg">RFIs, Sources Sought &amp; Simplified Acquisition</h3>
+          <p class="mt-2">Fast response to Sources Sought notices, RFIs, and micro-purchase / simplified acquisition task orders with tailored capability statements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Codes -->
+  <section class="section" aria-labelledby="codes-heading">
+    <div class="container max-w-5xl mx-auto">
+      <h2 id="codes-heading" class="section-title">Official Codes — NAICS &amp; PSC</h2>
+      <p class="section-subtitle">Copy-ready codes for market research, SAM.gov registration, and set-aside justification.</p>
+
+      <h3 class="text-xl font-bold text-cyan-300 mb-4">NAICS Codes</h3>
+      <div class="overflow-x-auto rounded-xl border border-slate-700/50 mb-10">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead>
+            <tr class="bg-navy-light text-white">
+              <th scope="col" class="px-4 py-3 font-semibold">Code</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Description</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-200">
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541511</td><td class="px-4 py-3">Custom Computer Programming Services <span class="text-cyan-300">(Primary)</span></td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541512</td><td class="px-4 py-3">Computer Systems Design Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541513</td><td class="px-4 py-3">Computer Facilities Management Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">518210</td><td class="px-4 py-3">Computing Infrastructure &amp; Cloud Providers</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541518</td><td class="px-4 py-3">Computer Systems Integration Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541519</td><td class="px-4 py-3">Other Computer Related Services</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">541690</td><td class="px-4 py-3">Other Scientific &amp; Technical Consulting Services</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-xl font-bold text-cyan-300 mb-4">Product Service Codes (PSCs)</h3>
+      <div class="overflow-x-auto rounded-xl border border-slate-700/50">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead>
+            <tr class="bg-navy-light text-white">
+              <th scope="col" class="px-4 py-3 font-semibold">Code</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Description</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-200">
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DA01</td><td class="px-4 py-3">IT &amp; Telecom — Business Application / Software Development</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DB10</td><td class="px-4 py-3">Cloud Computing / IaaS &amp; PaaS</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DJ01</td><td class="px-4 py-3">IT Security &amp; Compliance</td></tr>
+            <tr class="border-t border-slate-700/50"><td class="px-4 py-3 font-bold text-white">DE01</td><td class="px-4 py-3">IT Systems Development &amp; Integration</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <!-- Core Competencies -->
-  <section class="section">
+  <section class="section section-dark">
     <div class="container">
       <h2 class="section-title">Core Competencies</h2>
+      <p class="section-subtitle">Four federal-grade capabilities aligned to 2026 compliance frameworks.</p>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="card">
           <h3>Information Systems Design</h3>
-          <p>Architecture, integration, and modernization of federal information systems with emphasis on resilience, scalability, and security.</p>
+          <ul class="mt-3 space-y-1 text-sm text-slate-300">
+            <li class="list-disc pl-4">AWS GovCloud, hybrid/multi-cloud architecture</li>
+            <li class="list-disc pl-4">Legacy modernization & system interoperability</li>
+          </ul>
         </div>
         <div class="card">
           <h3>Custom Software Development</h3>
-          <p>Full-stack application development, Java/Spring Boot, React, and Node.js solutions tailored to mission requirements.</p>
+          <ul class="mt-3 space-y-1 text-sm text-slate-300">
+            <li class="list-disc pl-4">Java 21 / Spring Boot 3 microservices</li>
+            <li class="list-disc pl-4">DevSecOps CI/CD · Secure REST APIs</li>
+          </ul>
         </div>
         <div class="card">
-          <h3>Emerging Tech / AI & Vector DBs</h3>
-          <p>Retrieval-Augmented Generation, semantic search, and vector database implementations for intelligent federal platforms.</p>
+          <h3>Emerging Technologies &amp; AI</h3>
+          <ul class="mt-3 space-y-1 text-sm text-slate-300">
+            <li class="list-disc pl-4">AI-powered data ingestion pipelines</li>
+            <li class="list-disc pl-4">Vector DB (Redis memory optimization)</li>
+          </ul>
         </div>
         <div class="card">
-          <h3>Cybersecurity / FedRAMP & FISMA</h3>
-          <p>Zero-trust architecture, compliance automation, and continuous monitoring aligned to NIST SP 800-53 and FedRAMP baselines.</p>
+          <h3>Cybersecurity &amp; Compliance</h3>
+          <ul class="mt-3 space-y-1 text-sm text-slate-300">
+            <li class="list-disc pl-4">FedRAMP · FISMA · NIST SP 800-53 / 800-171</li>
+            <li class="list-disc pl-4">CMMC 2.0 readiness · RMF / ATO support</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -80,29 +163,41 @@ import CertShowcase from '../components/CertShowcase.astro';
   <!-- Past Performance -->
   <section class="section section-dark">
     <div class="container">
-      <h2 class="section-title">Past Performance</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <h2 class="section-title">Mission-Outcome Past Performance</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="card">
           <h3>Department of Defense</h3>
-          <p class="text-slate-400 text-sm">Cloud migration and DevOps pipelines supporting mission-critical workloads under NIST 800-53 controls.</p>
+          <p class="text-sm text-slate-300 mt-2">Built resilient microservices and secure HL7/FHIR data pipelines for mission-critical Electronic Health Records (EHR), Periodic Health Assessments (PHA), and medical readiness platforms.</p>
+          <p class="mt-3 text-xs text-cyan-300">EHR · HL7/FHIR · PHA · NIST 800-53</p>
         </div>
         <div class="card">
           <h3>Defense Health Agency (DHA)</h3>
-          <p class="text-slate-400 text-sm">Secure data integration and compliance services for federal health IT systems.</p>
+          <p class="text-sm text-slate-300 mt-2">Secure data integration and compliance services for federal health IT systems, including health-data interoperability and RMF/ATO support.</p>
+          <p class="mt-3 text-xs text-cyan-300">DHA · FISMA · RMF · ATO</p>
+        </div>
+        <div class="card">
+          <h3>U.S. Air Force (Legacy Modernization)</h3>
+          <p class="text-sm text-slate-300 mt-2">Legacy modernization to cloud-native Java/Spring Boot microservices under a secure DevSecOps SDLC.</p>
+          <p class="mt-3 text-xs text-cyan-300">USAF · Java/Spring Boot · DevSecOps</p>
+        </div>
+        <div class="card">
+          <h3>Department of Homeland Security (Subcontract)</h3>
+          <p class="text-sm text-slate-300 mt-2">Secure AWS cloud infrastructure and Identity &amp; Access Management (IAM) under strict FISMA controls.</p>
+          <p class="mt-3 text-xs text-cyan-300">DHS (sub) · AWS · IAM · FISMA</p>
         </div>
       </div>
       <div class="mt-12 text-center">
-        <a href="/contact/" class="btn btn-primary">Request Capability Statement</a>
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary">Book a Free Consultation</a>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="section section-dark text-center">
+  <section class="section section-dark text-center pt-0">
     <div class="container max-w-3xl mx-auto">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Support Your Mission?</h2>
       <p class="text-slate-300 mb-8">As a verified SDVOSB, we hold direct access to federal contracting opportunities reserved for veteran-owned small businesses.</p>
-      <a href="/contact/" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary btn-lg">Schedule via Calendar</a>
     </div>
   </section>
 </Layout>

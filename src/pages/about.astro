@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CertShowcase from '../components/CertShowcase.astro';
+
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3BAACo1AeBgQNwShiAEId_i50GrQngwV_irk1BiWtmkiR7o1-CPso5Z61wfdWVsEM-K-pExO3D?gv=true';
 ---
 
 <Layout title="About" description="About Vet Tech Solutions — veteran-owned federal IT consultancy led by Adam M. Erickson, President.">
@@ -8,7 +10,7 @@ import CertShowcase from '../components/CertShowcase.astro';
     <div class="container text-center">
       <h1 class="text-4xl md:text-5xl font-bold mb-6">About Vet Tech Solutions</h1>
       <p class="text-xl text-slate-300 max-w-3xl mx-auto mb-8">Veteran-owned federal IT consultancy delivering secure, modern systems for defense and civilian agencies.</p>
-      <img src="/images/logo.png" alt="Vet Tech Solutions Logo" class="mx-auto h-40 w-auto object-contain" />
+      <img src="/images/logo.png" alt="Vet Tech Solutions Eagle & Shield Logo" class="mx-auto h-40 w-auto object-contain" />
     </div>
   </section>
 
@@ -36,16 +38,16 @@ import CertShowcase from '../components/CertShowcase.astro';
 
   <section class="section section-dark">
     <div class="container">
-      <h2 class="section-title">Verified Certifications & Registrations</h2>
+      <h2 class="section-title">Verified Certifications &amp; Registrations</h2>
       <CertShowcase />
     </div>
   </section>
 
   <section class="section section-dark text-center pt-0">
     <div class="container max-w-3xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Work With You?</h2>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Work With Us?</h2>
       <p class="text-slate-300 mb-8">As a verified SDVOSB, we have direct access to federal contracting opportunities reserved for veteran-owned small businesses.</p>
-      <a href="/contact/" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary btn-lg">Schedule via Calendar</a>
     </div>
   </section>
 </Layout>
