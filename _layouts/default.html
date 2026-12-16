@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="{{ site.url }}/assets/images/logo.png">
   
   <!-- Favicons -->
-  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   
   <!-- Fonts -->
@@ -54,13 +54,7 @@
     "priceRange": "$$$",
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       "opens": "09:00",
       "closes": "17:00"
     },
@@ -90,7 +84,7 @@
   
   {% include footer.html %}
   
-  <!-- Web3Forms Contact Form Handler -->
+  <!-- Alpine.js for contact form -->
   <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
 </body>
 </html>

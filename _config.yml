@@ -1,9 +1,9 @@
 # Jekyll Configuration
 # Vet Tech Solutions - SDVOSB Government IT Consulting
 
-title: "{{ site.data.business.business.name }}"
-email: "{{ site.data.business.contact.email }}"
-description: "{{ site.data.business.business.description }}"
+title: "Vet Tech Solutions"
+email: "aerickson@vettsolutions.com"
+description: "SBA-Verified Service-Disabled Veteran-Owned Small Business delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies."
 
 baseurl: "/"
 url: "https://vettsolutions.com"
@@ -35,29 +35,17 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
 
-#defaults:
-#  - scope:
-#      path: ""
-#    values:
-#      layout: default
-#      comments: false
+# GitHub Pages
+github_pages: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      comments: false
 
 # Build settings
 highlighter: rouge
 incremental: false
-lsi: false
-force_polling: false
 future: false
-unmarked: false
-
-# GitHub Pages
-github_pages: true
-remote_theme: :jekyll-theme-cayman
-lsi: false
-force_colletion_build: false
-
-# Markdown settings
-markdown: kramdown
-kramdown:
-  html_to_math: true
-  hard_wrap: true
