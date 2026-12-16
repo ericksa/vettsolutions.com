@@ -3,9 +3,13 @@
 */
 
 :root {
-  --color-primary: #0c4a6e;
+  --color-primary: #0c2340;
+  --color-navy-deep: #081b33;
+  --color-navy: #0c2340;
+  --color-gold: #d4af37;
+  --color-gold-light: #e5be53;
+  --color-accent: #d4af37;
   --color-secondary: #0d9488;
-  --color-accent: #dc2626;
   --color-success: #16a34a;
 
   --color-text: #1e293b;
@@ -1817,3 +1821,18 @@ strong {
 .section-dark .text-muted {
   color: rgba(255,255,255,0.8).
 }
+/* VTS emblem + official badges (navy/gold palette) */
+.logo-img{height:44px;width:44px;object-fit:contain;border-radius:50%}
+.hero-emblem{height:220px;width:220px;object-fit:contain;margin:0 auto 1.5rem;display:block}
+.badge-card{background:#fff;border:1px solid var(--color-border);border-radius:12px;padding:1rem;display:flex;align-items:center;justify-content:center}
+.badge-card img{max-height:120px;width:auto;max-width:100%;object-fit:contain}
+.cert-badge-img{max-height:110px;width:auto;margin:0 auto 0.75rem}
+.hero{background:linear-gradient(135deg,var(--color-navy-deep) 0%,var(--color-navy) 100%);color:#fff}
+.hero .hero-title,.hero .lead,.hero .hero-subtitle{color:#fff}
+.hero .text-muted{color:rgba(255,255,255,.85)}
+.btn-primary{background-color:var(--color-gold);color:var(--color-navy-deep)}
+.btn-outline{border-color:var(--color-gold);color:var(--color-gold-light)}
+.site-header{background:var(--color-navy-deep)}
+.site-header .logo-text,.site-header a{color:#fff}
+.site-footer{background:var(--color-navy-deep);color:#fff}
+.site-footer a,.site-footer p{color:rgba(255,255,255,.9)}

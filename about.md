@@ -36,7 +36,7 @@ permalink: /about/
       
       <div class="text-center">
         <div class="logo-display mb-md">
-          <img src="/assets/images/logo.png" alt="Vet Tech Solutions Logo" width="200" height="200" style="border-radius: 12px;">
+          <img src="/assets/images/logo.png" alt="Vet Tech Solutions Logo" class="hero-emblem" width="220" height="220">
         </div>
       </div>
     </div>
@@ -65,13 +65,13 @@ permalink: /about/
   <div class="container text-center">
     <h2 class="section-title mb-lg">Verified & Compliant</h2>
     <div class="grid grid-4 gap-lg max-w-4xl mx-auto">
-      <div class="cert-card text-center">
-        <div class="cert-icon">✓</div>
+      <div class="cert-card badge-card text-center">
+        <img src="/assets/images/sdvosb-certified.png" alt="SBA Service-Disabled Veteran-Owned Certified" class="cert-badge-img">
         <h3>SDVOSB</h3>
         <p class="text-muted">SBA-Verified Service-Disabled Veteran-Owned Small Business</p>
       </div>
-      <div class="cert-card text-center">
-        <div class="cert-icon">✓</div>
+      <div class="cert-card badge-card text-center">
+        <img src="/assets/images/vosb-certified.png" alt="SBA Veteran-Owned Certified" class="cert-badge-img">
         <h3>VOSB</h3>
         <p class="text-muted">Veteran-Owned Small Business Registered with VA</p>
       </div>

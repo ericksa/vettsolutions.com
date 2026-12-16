@@ -6,6 +6,7 @@ permalink: /
 ---
 <section class="hero">
 <div class="container text-center">
+<img src="/assets/images/logo.png" alt="Vet Tech Solutions" class="hero-emblem" width="220" height="220">
 <div class="hero-badge">
 SBA-Verified SDVOSB | UEI: K42NWM2PAM81
 </div>

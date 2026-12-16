@@ -9,7 +9,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description | default: site.data.business.meta.description }}">
-  <meta property="og:image" content="{{ site.url }}/assets/images/logo.svg">
+  <meta property="og:image" content="{{ site.url }}/assets/images/logo.png">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:type" content="website">
   
@@ -17,10 +17,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title }}">
   <meta name="twitter:description" content="{{ page.description | default: site.data.business.meta.description }}">
-  <meta name="twitter:image" content="{{ site.url }}/assets/images/logo.svg">
+  <meta name="twitter:image" content="{{ site.url }}/assets/images/logo.png">
   
   <!-- Favicons -->
-  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+  <link rel="icon" href="/assets/images/logo.png" type="image/png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   
   <!-- Fonts -->
@@ -50,7 +51,7 @@
       "addressCountry": "US"
     },
     "businessType": "IT Consulting",
-    "photo": "{{ site.url }}/assets/images/logo.svg",
+    "photo": "{{ site.url }}/assets/images/logo.png",
     "priceRange": "$$$",
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
