@@ -1,0 +1,6 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="90" cy="90" r="90" fill="#0c4a6e"/>
+  <path d="M67.5 90h45v45h-45v-45z" fill="#0ea5e9"/>
+  <circle cx="90" cy="90" r="22.5" fill="white"/>
+  <text x="90" y="121.5" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0c4a6e" text-anchor="middle">Vet Tech Solutions</text>
+</svg>

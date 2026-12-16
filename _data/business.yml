@@ -29,7 +29,7 @@ services:
       - "FedRAMP compliant"
       - "Infrastructure as Code"
       - "Disaster recovery planning"
-    pdf: "https://drive.google.com/file/d/1AwsCloudBrochure/view?usp=sharing"
+    pdf: "/assets/pdf/aws-cloud-brochure.pdf"
 
   - id: "java-spring"
     title: "Java/Spring Boot Development"
@@ -40,7 +40,7 @@ services:
       - "Microservices architecture"
       - "RESTful API design"
       - "Legacy modernization"
-    pdf: "https://drive.google.com/file/d/1JavaSpringBrochure/view?usp=sharing"
+    pdf: "/assets/pdf/java-spring-brochure.pdf"
 
   - id: "cybersecurity"
     title: "Cybersecurity & Compliance"
@@ -51,7 +51,7 @@ services:
       - "NIST framework alignment"
       - "Identity & Access Management"
       - "PKI/PIV integration"
-    pdf: "https://drive.google.com/file/d/1CybersecurityBrochure/view?usp=sharing"
+    pdf: "/assets/pdf/cybersecurity-brochure.pdf"
 
   - id: "devops"
     title: "DevOps & CI/CD"
@@ -62,7 +62,7 @@ services:
       - "Container orchestration"
       - "Security scanning"
       - "Monitoring solutions"
-    pdf: "https://drive.google.com/file/d/1DevOpsBrochure/view?usp=sharing"
+    pdf: "/assets/pdf/devops-brochure.pdf"
 
 certifications:
   - name: "SDVOSB"
@@ -77,7 +77,7 @@ certifications:
 
   - name: "SAM"
     title: "SAM.gov Registered"
-    description: "UEI: {{ site.data.business.registrations.uei }}"
+    description: "UEI: K42NWM2PAM81"
     image: "/assets/images/sam-badge.svg"
 
   - name: "CLEARANCE"
@@ -98,7 +98,7 @@ social:
   linkedin: "https://www.linkedin.com/company/vetttechsolutions"
   github: "https://github.com/ericksa/vettsolutions.com"
 
-booking_link: "https://calendar.google.com/calendar/u/0/r scheduling"
+booking_link: "/contact/"
 pdf_brochure: "/assets/pdf/capability-statement.pdf"
 
 meta:

@@ -5,7 +5,7 @@ title: "Vet Tech Solutions"
 email: "aerickson@vettsolutions.com"
 description: "SBA-Verified Service-Disabled Veteran-Owned Small Business delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies."
 
-baseurl: "/"
+baseurl: ""
 url: "https://vettsolutions.com"
 
 # Build settings

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | {{ site.data.business.business.name }}</title>
+  <title>{{ page.title }} | Vet Tech Solutions</title>
   <meta name="description" content="{{ page.description | default: site.data.business.meta.description }}">
   
   <!-- Open Graph -->
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description | default: site.data.business.meta.description }}">
-  <meta property="og:image" content="{{ site.url }}/assets/images/logo.png">
+  <meta property="og:image" content="{{ site.url }}/assets/images/logo.svg">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:type" content="website">
   
@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title }}">
   <meta name="twitter:description" content="{{ page.description | default: site.data.business.meta.description }}">
-  <meta name="twitter:image" content="{{ site.url }}/assets/images/logo.png">
+  <meta name="twitter:image" content="{{ site.url }}/assets/images/logo.svg">
   
   <!-- Favicons -->
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
@@ -36,21 +36,21 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "{{ site.data.business.business.name }}",
-    "legalName": "{{ site.data.business.business.legal_name }}",
+    "name": "Vet Tech Solutions",
+    "legalName": "Vet Tech Solutions LLC",
     "url": "{{ site.url }}",
-    "telephone": "{{ site.data.business.contact.phone }}",
-    "email": "{{ site.data.business.contact.email }}",
+    "telephone": "231-343-7221",
+    "email": "aerickson@vettsolutions.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "{{ site.data.business.contact.address | split: ', ' | first }}",
+      "streetAddress": "914 Benston Road",
       "addressLocality": "Whitehall",
       "addressRegion": "MI",
       "postalCode": "49461",
       "addressCountry": "US"
     },
     "businessType": "IT Consulting",
-    "photo": "{{ site.url }}/assets/images/logo.png",
+    "photo": "{{ site.url }}/assets/images/logo.svg",
     "priceRange": "$$$",
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
@@ -59,13 +59,13 @@
       "closes": "17:00"
     },
     "sameAs": [
-      "{{ site.data.business.social.linkedin }}",
-      "{{ site.data.business.social.github }}"
+      "https://www.linkedin.com/company/vetttechsolutions",
+      "https://github.com/ericksa/vettsolutions.com"
     ],
     "identification": {
       "@type": "PropertyValue",
       "name": "UEI",
-      "value": "{{ site.data.business.registrations.uei }}"
+      "value": "K42NWM2PAM81"
     },
     "memberOf": {
       "@type": "Organization",

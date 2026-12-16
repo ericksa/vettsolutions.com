@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Services - {{ site.data.business.business.name }}
-description: AWS Cloud, Java/Spring Boot, Cybersecurity, DevOps, and Data Integration solutions
+title: "Services"
+description: "AWS Cloud, Java/Spring Boot, Cybersecurity, DevOps, and Data Integration solutions"
 permalink: /services/
 ---
 
@@ -30,7 +30,7 @@ permalink: /services/
           <a href="{{ service.pdf }}" class="btn btn-outline" target="_blank">
             Download Brochure
           </a>
-          <a href="#contact" class="btn btn-primary">
+          <a href="/contact/" class="btn btn-primary">
             Contact Us
           </a>
         </div>
@@ -50,8 +50,7 @@ permalink: /services/
       <div class="service-card">
         <div class="service-icon">📊</div>
         <h3>Data Integration</h3>
-        <p class="service-description">ETL pipelines, HL7/FHIR integration, and API connections for government healthcare systems.</p>
-        <ul class="service-features">
+        <p class="service-description">ETL pipelines, HL7/FHIR integration, and API connections for government healthcare systems.</        <ul class="service-features">
           <li>HL7 V2/V3 and FHIR healthcare data</li>
           <li>Kafka streaming and event processing</li>
           <li>Data transformation pipelines</li>

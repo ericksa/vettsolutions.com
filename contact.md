@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Contact - {{ site.data.business.business.name }}
-description: Contact Vet Tech Solutions for federal IT consulting services
+title: "Contact"
+description: "Contact Vet Tech Solutions for federal IT consulting services"
 permalink: /contact/
 ---
 <section class="section">
@@ -21,31 +21,31 @@ permalink: /contact/
 <div class="contact-info mb-lg">
 <div class="contact-item">
 <span class="contact-label">Email</span>
-<a href="mailto:{{ site.data.business.contact.email }}" class="contact-value">{{ site.data.business.contact.email }}</a>
+<a href="mailto:aerickson@vettsolutions.com" class="contact-value">aerickson@vettsolutions.com</a>
 </div>
 
 <div class="contact-item">
 <span class="contact-label">Phone</span>
-<a href="tel:{{ site.data.business.contact.phone | replace: '-', '' }}" class="contact-value">{{ site.data.business.contact.phone }}</a>
+<a href="tel:2313437221" class="contact-value">231-343-7221</a>
 </div>
 
 <div class="contact-item">
 <span class="contact-label">Address</span>
-<span class="contact-value">{{ site.data.business.contact.address }}</span>
+<span class="contact-value">914 Benston Road, Whitehall, MI 49461</span>
 </div>
 
 <div class="contact-item">
 <span class="contact-label">Business Hours</span>
-<span class="contact-value">{{ site.data.business.contact.hours }}</span>
+<span class="contact-value">Monday-Friday: 9:00 AM - 5:00 PM EST</span>
 </div>
 </div>
 
 <h3 class="mb-md">Quick Actions</h3>
 <div class="cta-group">
-<a href="{{ site.baseurl }}/assets/pdf/capability-statement.pdf" class="btn btn-primary" download>
+<a href="/assets/pdf/capability-statement.pdf" class="btn btn-primary" download>
 Download Capability Statement
 </a>
-<a href="{{ site.data.business.booking_link }}" class="btn btn-secondary" target="_blank">
+<a href="/contact/" class="btn btn-secondary" target="_blank">
 Book a Free Call
 </a>
 </div>
@@ -56,8 +56,7 @@ Book a Free Call
 <p class="mb-md">Schedule a free 30-minute discovery call to discuss your project needs.</p>
 
 <div class="calendar-embed mb-md">
-<iframe src="https://calendar.google.com/calendar/u/0/r scheduling"
-style="border: 0; width: 100%; height: 400px; border-radius: 12px;"
+<iframe src="/contact/" style="border: 0; width: 100%; height: 400px; border-radius: 12px;"
 title="Book a consultation with Vet Tech Solutions"
 referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div>
@@ -65,7 +64,7 @@ referrerpolicy="no-referrer-when-downgrade"></iframe>
 <h4 class="mb-sm">Contact Form</h4>
 <form action="https://api.web3forms.com/submit" method="POST" x-data="{ submitting: false }" @submit.prevent="submitting = true">
 <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY">
-<input type="hidden" name="redirect" value="{{ site.url }}/thank-you/">
+<input type="hidden" name="redirect" value="/thank-you/">
 
 <div class="form-grid">
 <div class="form-group">

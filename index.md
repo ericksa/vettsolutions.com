@@ -1,17 +1,17 @@
 ---
 layout: default
-title: {{ site.data.business.business.name }}
-description: {{ site.data.business.business.description }}
+title: "Home"
+description: "SBA-Verified Service-Disabled Veteran-Owned Small Business delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies."
 permalink: /
 ---
 <section class="hero">
 <div class="container text-center">
 <div class="hero-badge">
-SBA-Verified SDVOSB | UEI: {{ site.data.business.registrations.uei }}
+SBA-Verified SDVOSB | UEI: K42NWM2PAM81
 </div>
 
 <h1 class="hero-title">Enterprise IT Solutions</h1>
-<p class="lead">{{ site.data.business.business.tagline }}</p>
+<p class="lead">Enterprise IT Consulting for Federal Agencies</p>
 
 <p class="hero-subtitle">
 Delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to federal agencies.
@@ -19,13 +19,13 @@ Delivering FedRAMP-compliant cloud solutions, cybersecurity, and DevOps to feder
 </p>
 
 <div class="hero-actions gap-lg">
-<a href="{{ site.baseurl }}/assets/pdf/capability-statement.pdf" class="btn btn-primary" download>
+<a href="/assets/pdf/capability-statement.pdf" class="btn btn-primary" download>
 Download Capability Statement
 </a>
-<a href="{{ site.baseurl }}/services/" class="btn btn-secondary">
+<a href="/services/" class="btn btn-secondary">
 View Our Services
 </a>
-<a href="{{ site.data.business.booking_link }}" class="btn btn-outline" target="_blank">
+<a href="/contact/" class="btn btn-outline" target="_blank">
 Book a Free Call
 </a>
 </div>
@@ -65,7 +65,7 @@ Book a Free Call
 <li>{{ feature }}</li>
 {% endfor %}
 </ul>
-<a href="{{ site.baseurl }}/services/{{ service.id }}/" class="btn btn-outline mt-sm">
+<a href="/services/" class="btn btn-outline mt-sm">
 Learn More
 </a>
 </div>
@@ -85,7 +85,7 @@ Learn More
 </div>
 <div class="cert-card text-center">
 <div class="cert-icon">📋</div>
-<h3>UEI: {{ site.data.business.registrations.uei }}</h3>
+<h3>UEI: K42NWM2PAM81</h3>
 <p class="text-muted">SAM.gov Registered</p>
 </div>
 <div class="cert-card text-center">
@@ -107,7 +107,7 @@ Learn More
 <div class="cta-box">
 <h2 class="cta-title mb-md">Ready to Get Started?</h2>
 <p class="cta-subtitle mb-lg">As a verified SDVOSB, we're ready to support your federal contracting needs.</p>
-<a href="{{ site.data.business.booking_link }}" class="btn btn-primary btn-lg" target="_blank">
+<a href="/contact/" class="btn btn-primary btn-lg" target="_blank">
 Book a Free Consultation
 </a>
 </div>
