@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CertShowcase from '../components/CertShowcase.astro';
+---
+
+<Layout title="About" description="About Vet Tech Solutions — veteran-owned federal IT consultancy led by Adam M. Erickson, President.">
+  <section class="pt-32 pb-12">
+    <div class="container text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">About Vet Tech Solutions</h1>
+      <p class="text-xl text-slate-300 max-w-3xl mx-auto mb-8">Veteran-owned federal IT consultancy delivering secure, modern systems for defense and civilian agencies.</p>
+      <img src="/images/logo.png" alt="Vet Tech Solutions Logo" class="mx-auto h-40 w-auto object-contain" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Our Mission</h2>
+        <p>To deliver mission-critical IT solutions with military-grade precision, accountability, and security — empowering federal agencies to modernize systems while meeting stringent compliance requirements.</p>
+        <ul class="mt-6 space-y-2">
+          <li><strong>Military Precision:</strong> Reliability, mission-focus, operational excellence</li>
+          <li><strong>Security-First:</strong> Active Secret clearance with federal compliance expertise</li>
+          <li><strong>Veteran-Focused:</strong> Dedicated to training and hiring fellow veterans</li>
+          <li><strong>Transparent:</strong> Clear communication and reliable delivery</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="text-2xl font-bold mb-2">Adam M. Erickson</h3>
+        <p class="text-cyan-300 text-sm font-semibold mb-4">President & Principal Consultant</p>
+        <p>U.S. Army veteran with 20+ years of experience in federal IT consulting, AWS GovCloud architecture, cybersecurity compliance, and enterprise application development.</p>
+        <p class="mt-4"><strong>Credentials:</strong> AWS Certified Solutions Architect, Active Secret security clearance (valid through Feb 2027)</p>
+        <p class="mt-2"><strong>Email:</strong> <a href="mailto:aerickson@vettsolutions.com">aerickson@vettsolutions.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Verified Certifications & Registrations</h2>
+      <CertShowcase />
+    </div>
+  </section>
+
+  <section class="section section-dark text-center pt-0">
+    <div class="container max-w-3xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Work With You?</h2>
+      <p class="text-slate-300 mb-8">As a verified SDVOSB, we have direct access to federal contracting opportunities reserved for veteran-owned small businesses.</p>
+      <a href="/contact/" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Services" description="Vet Tech Solutions federal IT services: Information Systems Design, Custom Software Development, Emerging Tech / AI & Vector DBs, Cybersecurity FedRAMP & FISMA.">
+  <section class="pt-32 pb-12">
+    <div class="container text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Services</h1>
+      <p class="text-xl text-slate-300 max-w-2xl mx-auto">Core competencies built for federal mission requirements.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-3xl font-bold mb-6">1. Information Systems Design</h2>
+          <p>Architecture, integration, and modernization of federal information systems with emphasis on resilience, scalability, and security.</p>
+          <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+            <li>System architecture & engineering</li>
+            <li>Cloud migration & modernization</li>
+            <li>Legacy system integration</li>
+            <li>Disaster recovery & high availability</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="text-xl font-bold text-cyan-300 mb-2">Core Competency</h3>
+          <p>Design secure, scalable federal information systems aligned to mission objectives and enterprise standards.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
+        <div class="card order-2 lg:order-2">
+          <h3 class="text-xl font-bold text-cyan-300 mb-2">Core Competency</h3>
+          <p>Full-stack application development — Java/Spring Boot, React, Node.js — tailored to mission requirements.</p>
+        </div>
+        <div>
+          <h2 class="text-3xl font-bold mb-6">2. Custom Software Development</h2>
+          <p>Agile delivery of secure, compliant software solutions that modernize federal operations and citizen-facing services.</p>
+          <ul class="mt-6 space-y-2 list-disc pl-6 text-slate-300">
+            <li>Java / Spring Boot back-ends</li>
+            <li>React & TypeScript front-ends</li>
+            <li>Node.js APIs & micro-services</li>
+            <li>DevOps & CI/CD pipelines</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <h2 class="section-title mb-12">Emerging Technologies & Cybersecurity</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="card">
+          <h3 class="text-2xl font-bold text-cyan-300 mb-4">Emerging Tech / AI & Vector Databases</h3>
+          <p>Retrieval-Augmented Generation (RAG), semantic search, and vector database implementations for intelligent federal platforms and decision support.</p>
+          <ul class="mt-4 space-y-1 list-disc pl-6 text-sm text-slate-300">
+            <li>Vector DB (Pinecone, Weaviate, pgvector)</li>
+            <li>LLM orchestration & prompt engineering</li>
+            <li>Semantic search & knowledge bases</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="text-2xl font-bold text-cyan-300 mb-4">Cybersecurity / FedRAMP & FISMA</h3>
+          <p>Zero-trust architecture, compliance automation, and continuous monitoring aligned to NIST SP 800-53 and FedRAMP baselines.</p>
+          <ul class="mt-4 space-y-1 list-disc pl-6 text-sm text-slate-300">
+            <li>FedRAMP Moderate readiness</li>
+            <li>FISMA / NIST 800-53 controls</li>
+            <li>Zero-trust network architecture</li>
+            <li>Continuous monitoring & ATO support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark text-center pt-0">
+    <div class="container max-w-3xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Which service fits your mission?</h2>
+      <a href="/contact/" class="btn btn-primary btn-lg">Request a Capability Brief</a>
+    </div>
+  </section>
+</Layout>

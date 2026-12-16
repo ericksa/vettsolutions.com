@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CertShowcase from '../components/CertShowcase.astro';
+---
+
+<Layout title="Home" description="SBA-Verified SDVOSB federal IT consulting — cloud, software, AI/ML, cybersecurity for DoD, VA, HHS, DOJ.">
+  <!-- Hero -->
+  <section class="pt-20 pb-12 lg:pt-24 lg:pb-16 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(135deg,#081b33_0%,#0f294a_100%)] -z-10" />
+    <div class="container relative text-center">
+      <img
+        src="/images/logo.png"
+        alt="Vet Tech Solutions Eagle & Shield Logo"
+        class="mx-auto mb-8 sm:mb-12 h-32 sm:h-40 md:h-48 object-contain"
+        width="300"
+        height="300"
+      />
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 text-xs sm:text-sm font-semibold mb-6 sm:mb-8">
+        SB<span class="text-navy-deep bg-navy px-1">A</span>-Verified SDVOSB
+      </div>
+      <h1 class="hero-title">Federal IT Consulting.<br />Veteran-Led. Mission-Ready.</h1>
+      <p class="hero-subtitle">
+        Enterprise cloud, custom software, AI/ML vector databases, and FedRAMP-aligned cybersecurity for DoD, VA, HHS, DOJ, and Defense Health Agency.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+        <a href="/pdf/capability-statement.pdf" class="btn btn-primary px-8 py-3 text-lg" download>Download Capability Statement</a>
+        <a href="/contact/" class="btn btn-outline px-8 py-3 text-lg">Book Consultation</a>
+      </div>
+      <!-- Stat bar -->
+      <div class="grid grid-cols-3 gap-8 max-w-md mx-auto mb-12 sm:mb-16">
+        <div class="stat">
+          <span class="stat-value">20+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">Active</span>
+          <span class="stat-label">Secret Clearance</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">100%</span>
+          <span class="stat-label">Veteran-Owned</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Registrations -->
+  <section class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Verified Certifications & Registrations</h2>
+      <CertShowcase />
+    </div>
+  </section>
+
+  <!-- Core Competencies -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Core Competencies</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="card">
+          <h3>Information Systems Design</h3>
+          <p>Architecture, integration, and modernization of federal information systems with emphasis on resilience, scalability, and security.</p>
+        </div>
+        <div class="card">
+          <h3>Custom Software Development</h3>
+          <p>Full-stack application development, Java/Spring Boot, React, and Node.js solutions tailored to mission requirements.</p>
+        </div>
+        <div class="card">
+          <h3>Emerging Tech / AI & Vector DBs</h3>
+          <p>Retrieval-Augmented Generation, semantic search, and vector database implementations for intelligent federal platforms.</p>
+        </div>
+        <div class="card">
+          <h3>Cybersecurity / FedRAMP & FISMA</h3>
+          <p>Zero-trust architecture, compliance automation, and continuous monitoring aligned to NIST SP 800-53 and FedRAMP baselines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Performance -->
+  <section class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Past Performance</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card">
+          <h3>Department of Defense</h3>
+          <p class="text-slate-400 text-sm">Cloud migration and DevOps pipelines supporting mission-critical workloads under NIST 800-53 controls.</p>
+        </div>
+        <div class="card">
+          <h3>Defense Health Agency (DHA)</h3>
+          <p class="text-slate-400 text-sm">Secure data integration and compliance services for federal health IT systems.</p>
+        </div>
+      </div>
+      <div class="mt-12 text-center">
+        <a href="/contact/" class="btn btn-primary">Request Capability Statement</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-dark text-center">
+    <div class="container max-w-3xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Support Your Mission?</h2>
+      <p class="text-slate-300 mb-8">As a verified SDVOSB, we hold direct access to federal contracting opportunities reserved for veteran-owned small businesses.</p>
+      <a href="/contact/" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+    </div>
+  </section>
+</Layout>

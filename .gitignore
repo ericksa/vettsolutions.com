@@ -1,3 +1,4 @@
 node_modules/
-.vitepress/dist/
-package-lock.json
+dist/
+.DS_Store
+.astro/
